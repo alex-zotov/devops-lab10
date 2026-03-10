@@ -1,0 +1,9 @@
+labels:
+- includeSelectors: true
+  pairs:
+    app: 'devops-course-2025'
+resources:
+- web-deployment.yaml
+- web-service.yaml
+- redis-deployment.yaml
+- redis-service.yaml

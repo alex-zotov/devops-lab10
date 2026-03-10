@@ -1,0 +1,14 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+spec:
+  template:
+    spec:
+      containers:
+      - name: web
+        env:
+        - name: REDIS_HOST
+          value: 'dev-redis'
+        - name: ENV
+          value: 'DEVELOPMENT'

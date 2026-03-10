@@ -1,0 +1,15 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+spec:
+  replicas: 2
+  template:
+    spec:
+      containers:
+      - name: web
+        env:
+        - name: REDIS_HOST
+          value: 'prod-redis'
+        - name: ENV
+          value: 'PRODUCTION'
